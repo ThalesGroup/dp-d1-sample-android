@@ -15,8 +15,8 @@ android {
         targetSdk libs.versions.targetSdk.get().toInteger()
         compileSdkVersion libs.versions.compileSdk.get().toInteger()
 
-        versionCode 40501
-        versionName "4.5.1"
+        versionCode 40502
+        versionName "4.5.2"
     }
 
     signingConfigs {
