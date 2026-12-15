@@ -18,6 +18,7 @@ import com.thalesgroup.d1.physicalcard.ui.main.PhysicalCardDetailFragment;
 import com.thalesgroup.d1.templates.R;
 import com.thalesgroup.d1.templates.core.ui.base.AbstractBaseFragment;
 import com.thalesgroup.d1.templates.ui.card.CardFragment;
+import com.thalesgroup.d1.templates.ui.digitalpushcard.DigitalPushCardFragment;
 import com.thalesgroup.d1.templates.ui.login.LoginFragment;
 
 /** Common home navigation; flavor adapters bind only their additional services. */

@@ -17,12 +17,9 @@ import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 import com.thalesgroup.d1.templates.R;
 import com.thalesgroup.d1.templates.core.Configuration;
-import com.thalesgroup.d1.templates.core.D1Core;
 import com.thalesgroup.d1.templates.pay.ui.PayAbstractBaseFragment;
 import com.thalesgroup.d1.templates.ui.home.HomeFragment;
-import com.thalesgroup.gemalto.d1.D1Exception;
 import com.thalesgroup.gemalto.d1.D1Task;
-import com.thalesgroup.gemalto.d1.messaging.MessagingService;
 
 import java.io.InputStream;
 import java.io.InputStreamReader;
