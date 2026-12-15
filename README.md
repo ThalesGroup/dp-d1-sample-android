@@ -60,12 +60,16 @@ SCOPE =
 
 The `d1.properties` file is **not** kept under version control to prevent it from being overwritten during repository updates.
 
+## Binary Integration
 
-## D1 SDK Binaries
+For a complete guide, please refer to the [Binary Integration](https://docs.payments.thalescloud.io/nfc-payment/integrate-d1-sdk/getting-started/configuration/1.-binary-integration/android) section of the D1 Developer Portal.
+Below are the key steps.
+
+### D1 SDK Binaries
 
 This sample application was tested with **D1 SDK version 4.5.1**.
 
-Please refer to the sample application's `build.gradle` files for the correct location of the D1 SDK binaries.
+Please refer to the sample application's **build.gradle** files for the correct location of the D1 SDK binaries.
 
 **`app/build.gradle`**
 
@@ -84,7 +88,17 @@ libs/
     └── d1-release-4.5.1.aar
 ```
 
-For more details, please refer to the [Binary Integration](https://docs.payments.thalescloud.io/nfc-payment/integrate-d1-sdk/getting-started/configuration/1.-binary-integration/android) section of the D1 Developer Portal.
+### 3rd Party Dependencies
+
+Add 3rd party libraries into **app/libs** folder as required in **app/build.gradle**:
+
+```groovy
+// Starting from SDK 4.4.0
+implementation files('libs/samsungpay_2.22.00.jar')
+
+//Starting from SDK 4.5.0
+implementation files("libs/play-services-tapandpay-18.7.0.aar")
+```
 
 ## Application Binding
 
