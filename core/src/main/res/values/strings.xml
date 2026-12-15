@@ -2,6 +2,7 @@
 <resources>
 
     <!-- Common -->
+    <string name="home_header">Good Afternoon</string>
     <string name="card_actions">Card actions</string>
     <string name="show_card_details">Show card details</string>
     <string name="hide_card_details">Hide card details</string>

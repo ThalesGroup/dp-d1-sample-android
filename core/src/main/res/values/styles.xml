@@ -28,6 +28,25 @@
         <item name="colorPrimary">@color/banking_blue</item>
     </style>
 
+    <style name="TextView.Montserrat" parent="AppTheme.TextView">
+        <item name="fontFamily">@font/montserrat_family</item>
+    </style>
+
+    <style name="TextView.Black.Title.33" parent="TextView.Montserrat">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">33sp</item>
+        <item name="fontFamily">@font/montserrat_light</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:layout_marginBottom">6dp</item>
+    </style>
+
+    <style name="TextView.Body" parent="TextView.Montserrat">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/medium_text_size</item>
+        <item name="android:gravity">center</item>
+    </style>
+
     <!-- High-contrast card details, matching the TSH sample card. -->
     <style name="TextView.Emboss" parent="AppTheme.TextView">
         <item name="android:fontFamily">sans-serif-medium</item>
